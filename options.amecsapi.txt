@@ -1,0 +1,6 @@
+key_modifiers_key.jei.transferRecipeBookmark:0,0,0
+key_modifiers_key.jei.maxTransferRecipeBookmark:0,0,0
+key_modifiers_key.jei.cheatItemStack:0,0,0
+key_modifiers_key.jei.toggleCheatModeConfigButton:0,0,0
+key_modifiers_key.jei.toggleHideIngredient:0,0,0
+key_modifiers_key.jei.toggleWildcardHideIngredient:0,0,0

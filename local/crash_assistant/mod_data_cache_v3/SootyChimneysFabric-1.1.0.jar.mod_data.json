@@ -1,0 +1,1 @@
+{"jarName":"SootyChimneysFabric-1.1.0.jar","modId":"sootychimneys","version":"1.1.0","mixinConfigs":[],"jarJarMods":[{"jarName":"midnightlib-1.4.1-fabric.jar","modId":"midnightlib","version":"1.4.1","mixinConfigs":["midnightlib.mixins.json"],"jarJarMods":[],"pathFromJarJar":"/META-INF/jars/"}],"curseForgeHash":3387746220,"modrinthHash":"8ab0b34bed59e287ca6ab247d77e02e6981181a5"}

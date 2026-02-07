@@ -1,0 +1,21 @@
+{
+  "favorites": [],
+  "lookup_history": [
+    "item:minecraft:redstone_block",
+    "item:minecraft:redstone",
+    "item:kubejs:nvidia_graphics_card",
+    "item:kubejs:ram"
+  ],
+  "craft_history": [
+    "minecraft:shield_decoration"
+  ],
+  "recipe_defaults": {
+    "added": [
+      "crafttweaker:ram"
+    ],
+    "tags": {},
+    "resolutions": {},
+    "disabled": []
+  },
+  "hidden_stacks": []
+}
